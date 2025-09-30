@@ -1,0 +1,10 @@
+D:\KimHieu\EncryptTool\bin\Debug\EncryptTool.exe.config
+D:\KimHieu\EncryptTool\bin\Debug\EncryptTool.exe
+D:\KimHieu\EncryptTool\bin\Debug\EncryptTool.pdb
+D:\KimHieu\EncryptTool\obj\Debug\EncryptTool.csproj.AssemblyReference.cache
+D:\KimHieu\EncryptTool\obj\Debug\EncryptTool.FormMain.resources
+D:\KimHieu\EncryptTool\obj\Debug\EncryptTool.Properties.Resources.resources
+D:\KimHieu\EncryptTool\obj\Debug\EncryptTool.csproj.GenerateResource.cache
+D:\KimHieu\EncryptTool\obj\Debug\EncryptTool.csproj.CoreCompileInputs.cache
+D:\KimHieu\EncryptTool\obj\Debug\EncryptTool.exe
+D:\KimHieu\EncryptTool\obj\Debug\EncryptTool.pdb
